@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the paper, and this repository if you use the programs or the data."
+title: "Certified statistics for a model of the Lorenz attractor: programs and data"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Thiam
+    given-names: Abdoulaye
+    affiliation: "School of Mathematics and Natural Sciences, Allen University, Columbia, SC, USA"
+    email: athiam@allenuniversity.edu
+repository-code: "https://github.com/Abdoulaye2210/Lorenz-Attractor-Certified-Statistics"
+license: MIT
+keywords:
+  - "Lorenz attractor"
+  - "Lyapunov exponent"
+  - "Ulam method"
+  - "transfer operator"
+  - "computer-assisted proof"
+  - "interval arithmetic"
+preferred-citation:
+  type: article
+  title: "Certified Lyapunov exponent, mixing, and central limit theorem for a model of the Lorenz attractor"
+  authors:
+    - family-names: Thiam
+      given-names: Abdoulaye
+      affiliation: "School of Mathematics and Natural Sciences, Allen University, Columbia, SC, USA"
+      email: athiam@allenuniversity.edu
+  year: 2026
+  status: preprint
