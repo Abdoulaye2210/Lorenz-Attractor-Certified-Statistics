@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# compiled programs
+*.o
+*.so
+rigorous/bin/
+
+# output that the programs write again
+runs/**/w_*.bin
+runs/**/v_*.bin
+!runs/rho28/w_4096.bin
+!runs/rho28/w_1048576.bin
+
+# system files
+.DS_Store
+Thumbs.db
