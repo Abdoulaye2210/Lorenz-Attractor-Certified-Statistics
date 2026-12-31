@@ -10,9 +10,9 @@ The companion paper has its own repository, [Lorenz-Maps-Regularity-and-Response
 
 > Abdoulaye Thiam, **Sharp regularity of invariant densities and higher-order response for expanding Lorenz maps**, preprint, 2026.
 
-![Simulation of the Lorenz flow and the certified normal laws](paper/overview.png)
+<p align="center"><img src="paper/overview.png" width="720" alt="Simulation of the Lorenz flow and the certified normal laws"></p>
 
-Figure 8.5 of the paper. Histograms of the 53376 values of the finite time Lyapunov exponent (left) and of the mean of z (right) over intervals of 15000 time units, from simulations of the Lorenz equations at rho = 28, and the normal densities with the certified means and variances.
+The content of Figure 8.5 of the paper. Histograms of the 53376 values of (a) the finite time Lyapunov exponent and (b) the mean of z over intervals of 15000 time units, from simulations of the Lorenz equations at rho = 28, and the normal densities with the certified means and variances. The program `paper/overview.py` draws this picture.
 
 ## The paper in short
 
