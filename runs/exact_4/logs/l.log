@@ -1,0 +1,7 @@
+eta=1e-5  g(eta)<=0.000514754  F(eta) in [-0.906022,-0.906021]  f^R(1) in [1.000000,1.000000]  f^R(F(eta)) <= -0.773715
+p= 1 branches=    2  sup g_p<=0.870551  W_p<=0.001030  Lambda_p<=0.871066  B_p<=40.5085  (targets 0.870986 40.5895) pieces=2
+p= 2 branches=    4  sup g_p<=0.757859  W_p<=0.002153  Lambda_p<=0.758935  B_p<=40.5825  (targets 0.758238 40.5901) pieces=34
+p= 3 branches=    8  sup g_p<=0.659754  W_p<=0.003330  Lambda_p<=0.661419  B_p<=40.5748  (targets 0.660084 40.5907) pieces=106
+p= 4 branches=   16  sup g_p<=0.574350  W_p<=0.004528  Lambda_p<=0.576613  B_p<=40.5867  (targets 0.574637 40.5910) pieces=250
+p= 5 branches=   32  sup g_p<=0.500001  W_p<=0.005721  Lambda_p<=0.502861  B_p<=40.5900  (targets 0.500251 40.5912) pieces=546
+p= 6 branches=   64  sup g_p<=0.435276  W_p<=0.006890  Lambda_p<=0.438721  B_p<=40.5912  (targets 0.435493 40.5913) pieces=1164
