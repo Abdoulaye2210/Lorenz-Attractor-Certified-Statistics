@@ -1,0 +1,14 @@
+inflated enclosures: 1.00001e-06 0.00100001 1
+eta=1e-4  g(eta)<=0.00305039  F(eta) in [-0.852404,-0.852401]  f^R(1) in [0.800569,0.800605]  f^R(F(eta)) <= -0.390697
+p= 1 branches=    2  sup g_p<=0.972281  W_p<=0.006101  Lambda_p<=0.975331  B_p<=24.2203  (targets 0.972767 24.2688) pieces=2
+p= 2 branches=    4  sup g_p<=0.938980  W_p<=0.013126  Lambda_p<=0.945543  B_p<=24.2681  (targets 0.939450 24.2737) pieces=42
+p= 3 branches=    8  sup g_p<=0.901707  W_p<=0.020921  Lambda_p<=0.912168  B_p<=24.2717  (targets 0.902158 24.2783) pieces=130
+p= 4 branches=   16  sup g_p<=0.861689  W_p<=0.029360  Lambda_p<=0.876369  B_p<=24.2795  (targets 0.862120 24.2799) pieces=308
+p= 5 branches=   32  sup g_p<=0.819857  W_p<=0.038341  Lambda_p<=0.839027  B_p<=24.2807  (targets 0.820267 24.2807) pieces=682
+p= 6 branches=   64  sup g_p<=0.776919  W_p<=0.047776  Lambda_p<=0.800806  B_p<=24.2800  (targets 0.777307 24.2812) pieces=1442
+p= 7 branches=  128  sup g_p<=0.733409  W_p<=0.057594  Lambda_p<=0.762206  B_p<=24.2808  (targets 0.733776 24.2816) pieces=2970
+p= 8 branches=  256  sup g_p<=0.689732  W_p<=0.067739  Lambda_p<=0.723601  B_p<=24.2814  (targets 0.690076 24.2819) pieces=6034
+p= 9 branches=  512  sup g_p<=0.646187  W_p<=0.078164  Lambda_p<=0.685269  B_p<=24.2819  (targets 0.646511 24.2822) pieces=12168
+p=10 branches= 1024  sup g_p<=0.602999  W_p<=0.088838  Lambda_p<=0.647418  B_p<=24.2822  (targets 0.603301 24.2824) pieces=24442
+p=11 branches= 2048  sup g_p<=0.560326  W_p<=0.099743  Lambda_p<=0.610197  B_p<=24.2825  (targets 0.560606 24.2827) pieces=48996
+p=12 branches= 4096  sup g_p<=0.518277  W_p<=0.110875  Lambda_p<=0.573714  B_p<=24.2827  (targets 0.518536 24.2830) pieces=98110
