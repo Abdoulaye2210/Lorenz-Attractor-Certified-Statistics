@@ -2,7 +2,7 @@
 
 Programs and data for the paper
 
-> Abdoulaye Thiam, **Certified Lyapunov exponent, mixing, and central limit theorem for a model of the Lorenz attractor**, preprint, 2026.
+> Abdoulaye Thiam, **Certified Lyapunov exponent, mixing, and central limit theorem for a model of the Lorenz attractor**, preprint, 2026. The PDF (72 pages) is on [ResearchGate](https://www.researchgate.net/publication/420168792_Certified_Lyapunov_exponent_mixing_and_central_limit_theorem_for_a_model_of_the_Lorenz_attractor).
 
 Author: Abdoulaye Thiam, School of Mathematics and Natural Sciences, Allen University, Columbia, SC 29204, USA, athiam@allenuniversity.edu
 
@@ -13,6 +13,10 @@ The companion paper has its own repository, [Lorenz-Maps-Regularity-and-Response
 <p align="center"><img src="paper/overview.png" width="720" alt="Simulation of the Lorenz flow and the certified normal laws"></p>
 
 The content of Figure 8.5 of the paper. Histograms of the 53376 values of (a) the finite time Lyapunov exponent and (b) the mean of z over intervals of 15000 time units, from simulations of the Lorenz equations at rho = 28, and the normal densities with the certified means and variances. The program `paper/overview.py` draws this picture.
+
+## Abstract of the paper
+
+The basic statistics of the Lorenz attractor, such as its largest Lyapunov exponent, are known from simulations and from periodic orbits but, as far as we know, not with proved error bounds. We prove such bounds for an explicit one-dimensional map that reproduces the quotient map of the Lorenz equations at the classical parameters. We show that its absolutely continuous invariant measure is unique and exponentially mixing, and we enclose the Lyapunov exponent of the suspension flow over this map, the mean return time and the mean of the third coordinate to about seven digits. We also prove a central limit theorem with a certified covariance matrix. It shows that the exponent over a long time and the mean of the third coordinate are almost perfectly anticorrelated, a fact that we have not found in the literature. All values, including those at four other Rayleigh numbers, agree with new simulations of the Lorenz flow. Our method combines Lasota–Yorke inequalities for iterates of the map with a coarse Ulam discretisation, which certifies the speed of mixing, and a fine piecewise linear density, whose error is controlled by the norm and the variation of its residual. We prove that it succeeds for every uniformly expanding and mixing Lorenz-like map of the class considered, and that its error decreases almost quadratically with the number of cells. Finally we prove that every odd map of the same form in an explicit neighbourhood is exponentially mixing, and we bound the change of its statistics. These bounds reduce an enclosure of the Lyapunov exponent of the Lorenz attractor to the smoothness of its quotient map and to a finite list of inequalities, which hold in our computations but which we do not prove. The companion paper determines the exact regularity of the invariant densities and their dependence on parameters, and tests its theorems on the map constructed here.
 
 ## The paper in short
 
@@ -35,7 +39,7 @@ The certified values concern the explicit map f_L and the flow over it. The pape
 | `runs/` | The output of all programs, one folder for each map. Of the binary files only the densities `rho28/w_4096.bin` and `rho28/w_1048576.bin` are included; the programs write the others again |
 | `simulations/` | Growth rates and time averages of z for 53376 batches of 15000 time units at each rho (columns: exponent, mean of z; eight orbits in turn) |
 | `lorenz_numerics/` | Computation of the quotient map and the first simulation (C programs and data) |
-| `paper/` | The programs that write the numbers, tables and figures of the paper, and their output (`figs/`, one PDF file for each panel; `tab_*.tex`; `numbers*.tex`). The manuscript itself is not included. |
+| `paper/` | The programs that write the numbers, tables and figures of the paper, and their output (`figs/`, one PDF file for each panel; `tab_*.tex`; `numbers*.tex`). The manuscript itself is not included; its PDF is on [ResearchGate](https://www.researchgate.net/publication/420168792_Certified_Lyapunov_exponent_mixing_and_central_limit_theorem_for_a_model_of_the_Lorenz_attractor). |
 
 ## How to repeat the computations
 
@@ -104,7 +108,8 @@ Please cite the paper, and this repository if you use the programs or the data.
   author = {Thiam, Abdoulaye},
   title  = {Certified {L}yapunov exponent, mixing, and central limit theorem for a model of the {L}orenz attractor},
   year   = {2026},
-  note   = {Preprint}
+  note   = {Preprint},
+  url    = {https://www.researchgate.net/publication/420168792}
 }
 
 @misc{Thiam2026CertifiedCode,
