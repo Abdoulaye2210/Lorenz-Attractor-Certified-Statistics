@@ -8,7 +8,7 @@ Author: Abdoulaye Thiam, School of Mathematics and Natural Sciences, Allen Unive
 
 The companion paper has its own repository, [Lorenz-Maps-Regularity-and-Response](https://github.com/Abdoulaye2210/Lorenz-Maps-Regularity-and-Response):
 
-> Abdoulaye Thiam, **Sharp regularity of invariant densities and higher-order response for expanding Lorenz maps**, preprint, 2026.
+> Abdoulaye Thiam, **Sharp regularity of invariant densities and higher-order response for expanding Lorenz maps**, preprint, 2026. The PDF (120 pages) is on [ResearchGate](https://www.researchgate.net/publication/420240823_Sharp_regularity_of_invariant_densities_and_higher-order_response_for_expanding_Lorenz_maps).
 
 <p align="center"><img src="paper/overview.png" width="720" alt="Simulation of the Lorenz flow and the certified normal laws"></p>
 
