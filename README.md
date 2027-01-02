@@ -12,7 +12,7 @@ The companion paper has its own repository, [Lorenz-Maps-Regularity-and-Response
 
 <p align="center"><img src="paper/overview.png" width="720" alt="Simulation of the Lorenz flow and the certified normal laws"></p>
 
-The content of Figure 8.5 of the paper. Histograms of the 53376 values of (a) the finite time Lyapunov exponent and (b) the mean of z over intervals of 15000 time units, from simulations of the Lorenz equations at rho = 28, and the normal densities with the certified means and variances. The program `paper/overview.py` draws this picture.
+The content of Figure 8.5 of the paper. Histograms of the 53376 values of (a) the finite time Lyapunov exponent and (b) the mean of $`z`$ over intervals of 15000 time units, from simulations of the Lorenz equations at $`\rho = 28`$, and the normal densities with the certified means and variances. The program `paper/overview.py` draws this picture.
 
 ## Abstract of the paper
 
@@ -20,24 +20,24 @@ The basic statistics of the Lorenz attractor, such as its largest Lyapunov expon
 
 ## The paper in short
 
-The paper gives a method that computes statistics of one-dimensional Lorenz-like maps with proved error bounds. It is applied to an explicit map f_L that reproduces the quotient map of the Lorenz equations at the classical parameters. The absolutely continuous invariant measure of f_L is unique and exponentially mixing, and for the suspension flow over f_L the paper proves the following values (Theorem 1.1).
+The paper gives a method that computes statistics of one-dimensional Lorenz-like maps with proved error bounds. It is applied to an explicit map $`f_L`$ that reproduces the quotient map of the Lorenz equations at the classical parameters. The absolutely continuous invariant measure of $`f_L`$ is unique and exponentially mixing, and for the suspension flow over $`f_L`$ the paper proves the following values (Theorem 1.1).
 
 | Quantity | Certified enclosure |
 |---|---|
 | largest Lyapunov exponent | [0.90563248, 0.90563263] |
-| mean of z | [23.5498960, 23.5498968] |
+| mean of $`z`$ | [23.5498960, 23.5498968] |
 | mean return time | [0.751073758, 0.751073774] |
 
-The certified values concern the explicit map f_L and the flow over it. The paper states precisely which hypotheses are missing for a theorem about the Lorenz equations themselves.
+The certified values concern the explicit map $`f_L`$ and the flow over it. The paper states precisely which hypotheses are missing for a theorem about the Lorenz equations themselves.
 
 ## Contents
 
 | Folder | Contents |
 |---|---|
-| `model/` | Coefficients of the maps f_rho, r_rho, Z_rho for rho = 27.5, 27.75, 28, 28.25, 28.5 (`model_*.json`; decimal numbers that are taken as exact), the test maps (`exact_*.json`), the fits (`fit.py`, `fits.json`) and older checks without error bounds (`*_np.py`, `sens.py`) |
+| `model/` | Coefficients of the maps $`f_\rho`$, $`r_\rho`$, $`Z_\rho`$ for $`\rho`$ = 27.5, 27.75, 28, 28.25, 28.5 (`model_*.json`; decimal numbers that are taken as exact), the test maps (`exact_*.json`), the fits (`fit.py`, `fits.json`) and older checks without error bounds (`*_np.py`, `sens.py`) |
 | `rigorous/` | The certified programs in C (interval arithmetic with directed rounding, MPFR for powers and logarithms) and their assembly in Python (mpmath.iv); `check_arb.py` is an independent check in ball arithmetic (python-flint) |
 | `runs/` | The output of all programs, one folder for each map. Of the binary files only the densities `rho28/w_4096.bin` and `rho28/w_1048576.bin` are included; the programs write the others again |
-| `simulations/` | Growth rates and time averages of z for 53376 batches of 15000 time units at each rho (columns: exponent, mean of z; eight orbits in turn) |
+| `simulations/` | Growth rates and time averages of $`z`$ for 53376 batches of 15000 time units at each $`\rho`$ (columns: exponent, mean of $`z`$; eight orbits in turn) |
 | `lorenz_numerics/` | Computation of the quotient map and the first simulation (C programs and data) |
 | `paper/` | The programs that write the numbers, tables and figures of the paper, and their output (`figs/`, one PDF file for each panel; `tab_*.tex`; `numbers*.tex`). The manuscript itself is not included; its PDF is on [ResearchGate](https://www.researchgate.net/publication/420168792_Certified_Lyapunov_exponent_mixing_and_central_limit_theorem_for_a_model_of_the_Lorenz_attractor). |
 
@@ -49,7 +49,7 @@ Install the Python packages with `pip install -r requirements.txt`. The certifie
 2. `bash rigorous/run_more.sh` repeats all other certified computations (about two hours): Theorems 1.2, 1.3 and 1.4, Tables 8.1 to 8.4, 9.1 and 10.1.
 3. In `paper/`: `gen_tex.py`, `gen_compare.py` and `gen_new.py` write the numbers and tables, and `make_figs.py` draws the figures (LaTeX is needed for the labels).
 4. Actual errors, in floating point: `decay_example.py` (Figure 8.1), `test_errors.py` (Table 9.1) and `mesh_errors.py FOLDER` (Table 8.1), where FOLDER is the folder `adapted_mesh` of the repository [Lorenz-Maps-Regularity-and-Response](https://github.com/Abdoulaye2210/Lorenz-Maps-Regularity-and-Response). The last two need the binary files of step 2.
-5. `rigorous/check_formulas.py` tests formulas and inequalities in the proofs in floating point. This is a check against misprints; no proof uses it. `rigorous/check_ly.py` compares the Lasota-Yorke constants of the maps f_rho with sampled values; this is not a proof either.
+5. `rigorous/check_formulas.py` tests formulas and inequalities in the proofs in floating point. This is a check against misprints; no proof uses it. `rigorous/check_ly.py` compares the Lasota-Yorke constants of the maps $`f_\rho`$ with sampled values; this is not a proof either.
 6. `paper/check_text.py` compares the numbers that are typed in the text of the paper with the data, and `paper/check_figs.py` compares the plotted points with the tables and with independent evaluations. Both need the LaTeX source of the paper, `lorenz_certified.tex`, in the folder `paper/`.
 
 ## Programs in `rigorous/`
@@ -58,14 +58,14 @@ Install the Python packages with `pip install -r requirements.txt`. The certifie
 |---|---|
 | `verify.c` | shape of the map |
 | `ly.c` | Lasota-Yorke constants |
-| `ulamc.c` | coarse operator, constants C_k and E_k |
+| `ulamc.c` | coarse operator, constants $`C_k`$ and $`E_k`$ |
 | `fine.c` | density and residual |
 | `obs.c` | integrals of the observables |
-| `var.c` | functions v_X, v_Y and integrals for the covariance |
-| `vpm.c` | the number V_pm |
+| `var.c` | functions $`v_X`$, $`v_Y`$ and integrals for the covariance |
+| `vpm.c` | the number $`V_{\pm}`$ |
 | `assemble.py`, `assemble_var.py`, `assemble_stab.py` | final interval computations |
 | `run_model.py` | runs the chain for one map |
-| `nbhd.sh` | constants for the neighbourhood of f_L |
+| `nbhd.sh` | constants for the neighbourhood of $`f_L`$ |
 | `outward.py` | decimal ends of intervals, rounded outwards |
 | `model.h`, `exact.h`, `dia.h`, `common.h` | evaluation of the maps and interval arithmetic |
 
@@ -106,7 +106,8 @@ Please cite the paper, and this repository if you use the programs or the data.
 ```bibtex
 @misc{Thiam2026Certified,
   author = {Thiam, Abdoulaye},
-  title  = {Certified {L}yapunov exponent, mixing, and central limit theorem for a model of the {L}orenz attractor},
+  title  = {Certified {L}yapunov exponent, mixing, and central limit theorem for a model of
+            the {L}orenz attractor},
   year   = {2026},
   note   = {Preprint},
   url    = {https://www.researchgate.net/publication/420168792}
@@ -114,7 +115,8 @@ Please cite the paper, and this repository if you use the programs or the data.
 
 @misc{Thiam2026CertifiedCode,
   author       = {Thiam, Abdoulaye},
-  title        = {Certified statistics for a model of the {L}orenz attractor: programs and data},
+  title        = {Certified statistics for a model of the {L}orenz attractor: programs and
+                  data},
   year         = {2026},
   howpublished = {\url{https://github.com/Abdoulaye2210/Lorenz-Attractor-Certified-Statistics}}
 }
